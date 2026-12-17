@@ -1,0 +1,152 @@
+{
+  "username": "KevinHGitCode",
+  "name": "KEVIN",
+  "role": "Full-stack developer · Laravel, React, TypeScript, Python",
+  "location": "Maicao, Colombia",
+  "about": [
+    {
+      "msg": "building Aura, QR attendance used at Universidad de La Guajira",
+      "date": "now"
+    },
+    {
+      "msg": "learning English every day: Anki + immersion, aiming for B1",
+      "date": "this week"
+    },
+    {
+      "msg": "shipped Passo: 1,375 tests and 58 E2E, built in 19 days",
+      "date": "2026"
+    },
+    {
+      "msg": "init: full-stack developer, Maicao, Colombia",
+      "date": "day one"
+    }
+  ],
+  "stack": [
+    "PHP",
+    "Laravel",
+    "Livewire",
+    "React",
+    "TypeScript",
+    "JavaScript",
+    "Python",
+    "FastAPI",
+    "Tailwind CSS",
+    "MySQL",
+    "Docker",
+    "Git",
+    "GitHub Actions",
+    "Vite",
+    "Astro",
+    "Linux"
+  ],
+  "projects": [
+    {
+      "name": "Aura",
+      "url": "https://github.com/KevinHGitCode/aura-showcase",
+      "desc": "QR attendance control with live statistics, used at Universidad de La Guajira.",
+      "lang": "PHP",
+      "tags": [
+        "Laravel",
+        "Livewire",
+        "React"
+      ],
+      "links": [
+        {
+          "label": "Case study",
+          "url": "https://github.com/KevinHGitCode/aura-showcase"
+        },
+        {
+          "label": "Demo",
+          "url": "https://asistencia.desarrollougmaicao.com"
+        }
+      ]
+    },
+    {
+      "name": "Passo",
+      "url": "https://github.com/KevinHGitCode/passo-showcase",
+      "desc": "Learn piano and guitar with instant correction, listening through the microphone.",
+      "lang": "TypeScript",
+      "tags": [
+        "React",
+        "Web Audio",
+        "Vitest"
+      ],
+      "links": [
+        {
+          "label": "Case study",
+          "url": "https://github.com/KevinHGitCode/passo-showcase"
+        },
+        {
+          "label": "Source code",
+          "url": "https://github.com/KevinHGitCode/Passo"
+        }
+      ]
+    },
+    {
+      "name": "Inventario Uniguajira",
+      "url": "https://github.com/KevinHGitCode/inventario-showcase",
+      "desc": "Asset inventory for the university, built as a team of four.",
+      "lang": "PHP",
+      "tags": [
+        "Laravel 12",
+        "MySQL",
+        "Team"
+      ],
+      "links": [
+        {
+          "label": "Case study",
+          "url": "https://github.com/KevinHGitCode/inventario-showcase"
+        }
+      ]
+    },
+    {
+      "name": "Speek control",
+      "url": "https://github.com/KevinHGitCode/speek-control-showcase",
+      "desc": "100% local voice analysis: pitch, pace, pauses and filler words.",
+      "lang": "Python",
+      "tags": [
+        "FastAPI",
+        "React",
+        "Whisper"
+      ],
+      "links": [
+        {
+          "label": "Case study",
+          "url": "https://github.com/KevinHGitCode/speek-control-showcase"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/KevinHGitCode",
+      "icon": "siGithub"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/kevin-diaz-garcia-846999240/",
+      "icon": "in"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/kevin.hdiaz/",
+      "icon": "siInstagram"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:kevinhafiddiazgarcia@gmail.com",
+      "icon": "siGmail"
+    },
+    {
+      "label": "Blog",
+      "url": "https://kevinhdiaz.com",
+      "icon": "www"
+    }
+  ],
+  "avatarCrop": {
+    "left": 167,
+    "top": 40,
+    "size": 640
+  }
+}
