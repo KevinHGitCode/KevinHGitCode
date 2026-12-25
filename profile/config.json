@@ -1,24 +1,53 @@
 {
   "username": "KevinHGitCode",
-  "name": "KEVIN",
-  "role": "Full-stack developer · Laravel, React, TypeScript, Python",
+  "name": "Kevin Diaz",
+  "role": "Full-stack developer. Laravel, React, TypeScript and Python",
   "location": "Maicao, Colombia",
-  "about": [
+  "about": "I build web products end to end, from the data model to the interface, and I like explaining how they work inside. Open to remote work, UTC-5.",
+  "projects": [
     {
-      "msg": "building Aura, QR attendance used at Universidad de La Guajira",
-      "date": "now"
+      "name": "Aura",
+      "shot": "aura.jpg",
+      "url": "https://github.com/KevinHGitCode/aura-showcase",
+      "desc": "QR attendance with live statistics, used at Universidad de La Guajira"
     },
     {
-      "msg": "learning English every day: Anki + immersion, aiming for B1",
-      "date": "this week"
+      "name": "Passo",
+      "shot": "passo.jpg",
+      "url": "https://github.com/KevinHGitCode/passo-showcase",
+      "desc": "Piano and guitar, corrected as you play"
     },
     {
-      "msg": "shipped Passo: 1,375 tests and 58 E2E, built in 19 days",
-      "date": "2026"
+      "name": "SchoolApp",
+      "shot": "school.jpg",
+      "url": "https://github.com/KevinHGitCode/schoolapp-showcase",
+      "desc": "A whole school, from enrollment to report cards"
     },
     {
-      "msg": "init: full-stack developer, Maicao, Colombia",
-      "date": "day one"
+      "name": "Contaldo",
+      "shot": "contaldo.jpg",
+      "url": "https://github.com/KevinHGitCode/Contaldo",
+      "desc": "Who owes you, how much and since when"
+    },
+    {
+      "name": "Speek control",
+      "shot": "speek.jpg",
+      "url": "https://github.com/KevinHGitCode/speek-control-showcase",
+      "desc": "Voice analysis that never leaves your computer"
+    }
+  ],
+  "more": [
+    {
+      "label": "Aura demo",
+      "url": "https://asistencia.desarrollougmaicao.com"
+    },
+    {
+      "label": "Passo source code",
+      "url": "https://github.com/KevinHGitCode/Passo"
+    },
+    {
+      "label": "Inventario Uniguajira",
+      "url": "https://github.com/KevinHGitCode/inventario-showcase"
     }
   ],
   "stack": [
@@ -39,114 +68,22 @@
     "Astro",
     "Linux"
   ],
-  "projects": [
-    {
-      "name": "Aura",
-      "url": "https://github.com/KevinHGitCode/aura-showcase",
-      "desc": "QR attendance control with live statistics, used at Universidad de La Guajira.",
-      "lang": "PHP",
-      "tags": [
-        "Laravel",
-        "Livewire",
-        "React"
-      ],
-      "links": [
-        {
-          "label": "Case study",
-          "url": "https://github.com/KevinHGitCode/aura-showcase"
-        },
-        {
-          "label": "Demo",
-          "url": "https://asistencia.desarrollougmaicao.com"
-        }
-      ]
-    },
-    {
-      "name": "Passo",
-      "url": "https://github.com/KevinHGitCode/passo-showcase",
-      "desc": "Learn piano and guitar with instant correction, listening through the microphone.",
-      "lang": "TypeScript",
-      "tags": [
-        "React",
-        "Web Audio",
-        "Vitest"
-      ],
-      "links": [
-        {
-          "label": "Case study",
-          "url": "https://github.com/KevinHGitCode/passo-showcase"
-        },
-        {
-          "label": "Source code",
-          "url": "https://github.com/KevinHGitCode/Passo"
-        }
-      ]
-    },
-    {
-      "name": "Inventario Uniguajira",
-      "url": "https://github.com/KevinHGitCode/inventario-showcase",
-      "desc": "Asset inventory for the university, built as a team of four.",
-      "lang": "PHP",
-      "tags": [
-        "Laravel 12",
-        "MySQL",
-        "Team"
-      ],
-      "links": [
-        {
-          "label": "Case study",
-          "url": "https://github.com/KevinHGitCode/inventario-showcase"
-        }
-      ]
-    },
-    {
-      "name": "Speek control",
-      "url": "https://github.com/KevinHGitCode/speek-control-showcase",
-      "desc": "100% local voice analysis: pitch, pace, pauses and filler words.",
-      "lang": "Python",
-      "tags": [
-        "FastAPI",
-        "React",
-        "Whisper"
-      ],
-      "links": [
-        {
-          "label": "Case study",
-          "url": "https://github.com/KevinHGitCode/speek-control-showcase"
-        }
-      ]
-    }
-  ],
   "links": [
     {
-      "label": "GitHub",
-      "url": "https://github.com/KevinHGitCode",
-      "icon": "siGithub"
-    },
-    {
       "label": "LinkedIn",
-      "url": "https://www.linkedin.com/in/kevin-diaz-garcia-846999240/",
-      "icon": "in"
+      "url": "https://www.linkedin.com/in/kevin-diaz-garcia-846999240/"
     },
     {
       "label": "Instagram",
-      "url": "https://www.instagram.com/kevin.hdiaz/",
-      "icon": "siInstagram"
+      "url": "https://www.instagram.com/kevin.hdiaz/"
     },
     {
       "label": "Email",
-      "url": "mailto:kevinhafiddiazgarcia@gmail.com",
-      "icon": "siGmail"
+      "url": "mailto:kevinhafiddiazgarcia@gmail.com"
     },
     {
       "label": "Blog",
-      "url": "https://kevinhdiaz.com",
-      "icon": "www"
+      "url": "https://kevinhdiaz.com"
     }
-  ],
-  "avatarCrop": {
-    "left": 167,
-    "top": 40,
-    "size": 640
-  }
+  ]
 }
